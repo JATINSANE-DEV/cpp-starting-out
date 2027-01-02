@@ -5,9 +5,6 @@
 4) calculate Total of the sale by (saleAmount+taxAmount)
 5) display Tax Amount and Total of the Sale*/
 
-
-
-
 #include<iostream>
 #include<iomanip>
 using namespace std;
